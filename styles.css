@@ -6,7 +6,7 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    background:#A6EDC6;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -52,7 +52,7 @@ h1 {
 
 .choice-btn:hover {
     transform: translateY(-5px);
-    background: rgba(255, 255, 255, 0.2);
+    background: #A38188;
 }
 
 #result {
@@ -81,24 +81,24 @@ h1 {
 }
 
 .player-score {
-    background: rgba(78, 205, 196, 0.2);
+    background:  #3F5EFB;
 }
 
 .computer-score {
-    background: rgba(255, 107, 107, 0.2);
+    background: #3F5EFB;
 }
 
 .win {
-    color: #4ecdc4;
+    color: green;
     font-weight: bold;
 }
 
 .lose {
-    color: #ff6b6b;
+    color: #FC466B;
     font-weight: bold;
 }
 
 .draw {
-    color: #ffd93d;
+    color: #150f66;
     font-weight: bold;
 }
